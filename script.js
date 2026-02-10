@@ -1,4 +1,4 @@
-let tamañoTexto = 16;
+let tamañoTexto = parseInt(document.getElementById("valor").textContent);
 
 const MIN = 10;
 const MAX = 40;
